@@ -48,7 +48,7 @@ The app is suitable for general audiences. It does not target children under 13 
 ## Contact
 
 - Email: yomtech44@gmail.com  
-- Phone: +251918724038  
+- Phone: +251935665344  
 - Privacy policy (HTTPS): https://zeaman.github.io/bahire-hasab-privacy/
 
 ## Changes
