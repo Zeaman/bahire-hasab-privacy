@@ -28,7 +28,7 @@ Stored only on your phone (not on Bahire-Hasab / YomTech servers):
 
 | Permission | Why |
 |---|---|
-| Notifications | Optional morning feast/fast alarms and midnight holiday-greeting reminders |
+| Notifications | Optional morning feast/fast alarms and morning holiday-greeting reminders |
 | Exact alarms (`SCHEDULE_EXACT_ALARM`) | Reliable alarm timing when you enable alarms |
 | Boot completed | Reschedule alarms after device restart |
 | Vibrate | Optional alarm vibration |
